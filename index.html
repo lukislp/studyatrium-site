@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>StudyAtrium – Lernplaner und Fokus-Timer auf deinem eigenen Server</title>
+  <meta name="description" content="StudyAtrium ist ein selbst gehosteter Lernplaner mit Fokus-Timer, Kalender und Notizen. Apps für iPhone, iPad, Apple Watch, Mac und Android, dazu die Web-App. Deine Daten bleiben auf deinem Server.">
+  <link rel="canonical" href="https://studyatrium.com/">
+  <link rel="alternate" hreflang="de" href="https://studyatrium.com/">
+  <link rel="alternate" hreflang="en" href="https://studyatrium.com/en/">
+  <link rel="alternate" hreflang="x-default" href="https://studyatrium.com/en/">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f4f2ee" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0e0e0f" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="favicon.ico" sizes="48x48">
+  <link rel="icon" href="assets/img/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="preload" href="assets/fonts/dmsans-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/site.css">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="StudyAtrium">
+  <meta property="og:locale" content="de_DE">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:url" content="https://studyatrium.com/">
+  <meta property="og:title" content="StudyAtrium – Lernplaner auf deinem eigenen Server">
+  <meta property="og:description" content="Fokus-Timer, Kalender, Notizen und Statistik. Für iPhone, iPad, Apple Watch, Mac, Android und den Browser – selbst gehostet.">
+  <meta property="og:image" content="https://studyatrium.com/assets/img/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="StudyAtrium App – Your study life, in your pocket. iOS, Android, macOS, Windows.">
+  <meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+  <a class="skip" href="#inhalt">Zum Inhalt springen</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="./">
+        <img src="assets/img/app-icon-192.png" width="32" height="32" alt="">
+        StudyAtrium
+      </a>
+      <nav class="site-nav" aria-label="Hauptnavigation">
+        <ul>
+          <li><a href="#app">Die App</a></li>
+          <li><a href="#datenschutz">Datenschutz</a></li>
+          <li><a href="#loslegen">Loslegen</a></li>
+          <li><a href="#fragen">Fragen</a></li>
+        </ul>
+      </nav>
+      <a class="lang" href="en/" hreflang="en" lang="en">English</a>
+    </div>
+  </header>
+
+  <main id="inhalt">
+    <section class="hero" aria-labelledby="hero-titel">
+      <div class="wrap">
+        <div>
+          <h1 id="hero-titel">Lernen planen. <em>Auf deinem eigenen Server.</em></h1>
+          <p class="lead">StudyAtrium ist ein Lernplaner mit Fokus-Timer, Kalender, Notizen und Statistik. Du betreibst den Server, die Apps verbinden sich mit ihm. Es gibt keinen zentralen Dienst, der deine Daten sammelt.</p>
+          <div class="cta">
+            <a class="badge-link" href="https://apps.apple.com/de/app/id6825451536">
+              <picture>
+                <source srcset="assets/img/badges/app-store-white-de-de.svg" media="(prefers-color-scheme: dark)">
+                <img src="assets/img/badges/app-store-black-de-de.svg" width="144" height="48" alt="Laden im App Store">
+              </picture>
+            </a>
+            <a class="text-cta" href="https://studylife-demo.lktec.org">Demo im Browser <span aria-hidden="true">→</span></a>
+            <a class="text-cta" href="#loslegen">So fängst du an <span aria-hidden="true">→</span></a>
+          </div>
+          <p class="platforms">Für iPhone, iPad, Apple Watch, Mac, Android, Windows und den Browser.</p>
+        </div>
+        <div class="hero-devices">
+          <figure class="device phone">
+            <img src="assets/img/shots/de/iphone/01-dashboard.jpg" width="860" height="1870" fetchpriority="high" decoding="async" alt="StudyAtrium auf dem iPhone, Dashboard mit Demodaten: „Guten Morgen.“, heute um 07:30 Mathematik: Lineare Algebra und um 14:00 Statistik, diese Woche 10 Sessions, 14 Stunden und 13 Tage Streak, darunter die Kurse MA-201, ST-201, ST-202 und CC-201.">
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="showcase" id="app" aria-labelledby="app-titel">
+      <div class="wrap">
+        <div class="showcase-head">
+          <h2 id="app-titel">Ein Ort für dein ganzes Studium</h2>
+          <p>Dashboard, Kalender und Auswertung sehen auf iPad, iPhone, Mac und im Browser gleich aus. Die Apps nutzen dieselbe Oberfläche wie die Web-App.</p>
+        </div>
+        <div class="stage">
+          <figure class="device tablet">
+            <img src="assets/img/shots/de/ipad/01-dashboard.jpg" width="1200" height="1600" loading="lazy" decoding="async" alt="Das Dashboard auf dem iPad mit Demodaten: die Sessions von heute, als Nächstes Statistik um 14:00, 10 Sessions und 14 Stunden diese Woche, Lernpensum für Woche und Monat im Plan, die letzten 8 Wochen als Balken, anstehende Kursziele, 25 von 180 ECTS und ein Ring mit dem Kurs-Fokus der letzten 30 Tage.">
+          </figure>
+          <figure class="device phone lift">
+            <img src="assets/img/shots/de/iphone/02-calendar.jpg" width="860" height="1870" loading="lazy" decoding="async" alt="Der Kalender auf dem iPhone in der Tagesansicht für Samstag, 21.11.2026, mit den Knöpfen Kalender importieren, Vorlagen und Wochenplan drucken.">
+          </figure>
+          <figure class="device phone">
+            <img src="assets/img/shots/de/iphone/05-statistics.jpg" width="860" height="1870" loading="lazy" decoding="async" alt="Die Auswertung auf dem iPhone mit Demodaten: 203 Stunden 45 Minuten gelernt, 158 Sessions, 9 Kurse, Notenschnitt 1,66 und 25 von 180 ECTS, 14 Prozent abgeschlossen.">
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section aria-label="Funktionen">
+      <div class="wrap">
+        <div class="feature">
+          <div class="feature-text">
+            <h2 id="timer-titel">Ein Timer, der im Sperrbildschirm weiterläuft</h2>
+            <p class="strong">Sechs eingebaute Modi von Klassisch 25/5 bis Ultradianer Rhythmus (90 Minuten), dazu deine eigenen.</p>
+            <p>Auf dem iPhone läuft der Timer als Live Activity im Sperrbildschirm und in der Dynamic Island. Pausieren und zurücksetzen geht direkt dort, ohne die App zu öffnen. Android zeigt ihn als laufende Mitteilung, ab Android 16 als Live Update.</p>
+          </div>
+          <div class="feature-visual pair">
+            <figure class="device phone">
+              <img src="assets/img/shots/de/iphone/03-focus.jpg" width="860" height="1870" loading="lazy" decoding="async" alt="Der Fokus-Timer auf dem iPhone im Modus Klassisch 25/5, bereit bei 25:00, darunter als Nächstes Statistik von 14:00 bis 15:30.">
+            </figure>
+            <figure class="plate">
+              <img src="assets/img/live-activity.jpg" width="520" height="960" loading="lazy" alt="iPhone-Sperrbildschirm um 9:41 mit der Live Activity: Lineare Algebra, Fokus, Runde 2 von 4, Pausentaste, Endzeit 18:40.">
+            </figure>
+          </div>
+        </div>
+
+        <div class="feature flip">
+          <div class="feature-text">
+            <h2 id="kalender-titel">Stundenplan rein, Lernplan raus</h2>
+            <p class="strong">Importiere deinen Stundenplan als .ics-Datei. Du siehst jeden Termin vorher, ordnest ihn einem Kurs zu und übernimmst nur, was du bestätigst.</p>
+            <p>Der Prüfungsplaner verteilt die offenen Themen eines Kurses auf freie Zeitfenster bis zur Prüfung und lässt bestehende Termine in Ruhe. Zu Sessions wird der Vorschlag erst, wenn du ihn annimmst. Dazu Wochen- und Tagesansicht, wiederkehrende Termine und ein Kalender-Abo für Apple oder Google Kalender.</p>
+          </div>
+          <div class="feature-visual single">
+            <figure class="device tablet">
+              <img src="assets/img/shots/de/ipad/02-calendar.jpg" width="1200" height="1600" loading="lazy" decoding="async" alt="Der Kalender auf dem iPad in der Wochenansicht vom 16. bis 22.11.2026 mit farbigen Sessions je Kurs, darüber Kalender importieren, Vorlagen, Wochenplan drucken und Filter für die Kurse.">
+            </figure>
+          </div>
+        </div>
+
+        <div class="feature">
+          <div class="feature-text">
+            <h2 id="statistik-titel">Sehen, wohin die Zeit geht</h2>
+            <p class="strong">Stunden pro Kurs, eine Heatmap über das ganze Jahr und dein Lernrhythmus nach Wochentag und Uhrzeit.</p>
+            <p>ECTS-Fortschritt und Notenschnitt, ein Jahresrückblick und ein Lernbericht als PDF, etwa für einen Stipendienantrag oder die Studienberatung.</p>
+          </div>
+          <div class="feature-visual single">
+            <figure class="device tablet">
+              <img src="assets/img/shots/de/ipad/05-statistics.jpg" width="1200" height="1600" loading="lazy" decoding="async" alt="Die Auswertung auf dem iPad mit Demodaten: 203 Stunden 45 Minuten, 158 Sessions, 9 Kurse, Notenschnitt 1,66, Studienfortschritt 25 von 180 ECTS, ECTS-Verlauf, Ist gegen Soll und ein Vergleich mit früheren Semestern. Oben die Knöpfe Jahresrückblick anzeigen und Studienbericht exportieren.">
+            </figure>
+          </div>
+        </div>
+
+        <div class="feature flip">
+          <div class="feature-text">
+            <h2 id="widgets-titel">Auf dem Homescreen und am Handgelenk</h2>
+            <p class="strong">Widgets zeigen Lernzeit, Serie, nächste Session und Kursfortschritt, auf iOS und Android, im hellen und im dunklen Erscheinungsbild.</p>
+            <p>Die Apple Watch zeigt deinen Tag, steuert den Timer auf dem iPhone und fragt nach jeder Session, wie sie lief. Dazu Komplikationen für das Zifferblatt.</p>
+          </div>
+          <div class="feature-visual widgets">
+            <figure class="plate">
+              <img src="assets/img/widgets.jpg" width="1245" height="555" loading="lazy" alt="Drei Homescreen-Widgets: 2:15 Stunden heute gelernt, 12 Tage Serie; ein mittleres Widget mit Knopf „Fokus starten“, 9:45 Stunden diese Woche und der nächsten Session um 14:00; Kursfortschritt mit 84 von 180 ECTS.">
+            </figure>
+            <figure class="plate watch-plate">
+              <img src="assets/img/watch.jpg" width="600" height="600" loading="lazy" decoding="async" alt="Die Apple Watch nach einer Session mit der Frage „Wie lief die Session?“ und drei Antworten: Daumen runter, neutral, Daumen hoch.">
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="more" aria-labelledby="mehr-titel">
+      <div class="wrap">
+        <h2 id="mehr-titel">Außerdem drin</h2>
+        <ul class="more-list">
+          <li>
+            <h3>Notizen zum Diktieren</h3>
+            <p>Markdown, Volltextsuche, Kurs-Zuordnung. Diktate transkribiert Whisper auf deinem Server, vorgelesen wird mit einer Piper-Stimme. Die Aufnahme bleibt auf deiner Instanz.</p>
+          </li>
+          <li>
+            <h3>Siri</h3>
+            <p>Öffnet den Fokus-Timer und sagt dir Serie und Lernzeit von heute und dieser Woche, auch bei geschlossener App.</p>
+          </li>
+          <li>
+            <h3>Alexa</h3>
+            <p>Fragen zu Lernzeit, nächster Session, Kursen, Lernzielen und Timer. Durchsucht Notizen und legt neue an.</p>
+          </li>
+          <li>
+            <h3>Apple Health, wenn du willst</h3>
+            <p>Lernbereitschaft aus der Herzfrequenzvariabilität, Schlafregelmäßigkeit, ein Bewegungshinweis. Nur auf dem Gerät ausgewertet, erst nach deinem Tipp auf „Verbinden“.</p>
+          </li>
+          <li>
+            <h3>27 Sprachen</h3>
+            <p>Alle 24 EU-Amtssprachen, dazu Ukrainisch, Russisch und Chinesisch (vereinfacht). Mitteilungen kommen in deiner Sprache.</p>
+          </li>
+          <li>
+            <h3>Barrierefrei</h3>
+            <p>Laut <a href="https://legal.lktec.org/studyatrium/accessibility/">Erklärung</a> konform mit WCAG 2.2 AA (Selbstbewertung), getestet mit VoiceOver, TalkBack und der größten Textgröße.</p>
+          </li>
+          <li>
+            <h3>Passkeys, mehrere Konten</h3>
+            <p>Anmeldung mit Passkey oder Passwort. Ein Server trägt mehrere getrennte Konten, etwa für die Familie, neue kommen per Einladung.</p>
+          </li>
+          <li>
+            <h3>Backup und Export</h3>
+            <p>Jedes Konto exportiert seine Daten als JSON. Wer den Server eingerichtet hat, lädt die ganze Datenbank herunter, auf Wunsch mit Passwort verschlüsselt.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="film" aria-labelledby="film-titel">
+      <div class="wrap">
+        <div class="film-head">
+          <h2 id="film-titel">31 Sekunden App</h2>
+          <p>Mit Musik, ohne Sprache. Deutsche Untertitel lassen sich im Player einschalten.</p>
+        </div>
+        <video controls preload="none" playsinline width="1920" height="1080" poster="assets/video/studyatrium-poster.jpg" aria-describedby="film-text">
+          <source src="assets/video/studyatrium.mp4" type="video/mp4">
+          <track kind="subtitles" src="assets/video/studyatrium.de.vtt" srclang="de" label="Deutsch">
+          <track kind="captions" src="assets/video/studyatrium.en.vtt" srclang="en" label="English">
+          <p>Dein Browser spielt das Video nicht ab. <a href="assets/video/studyatrium.mp4">Video herunterladen (MP4, 16 MB)</a>.</p>
+        </video>
+        <div class="film-notes">
+          <p id="film-text">Die Bildtexte im Video sind englisch. Hier stehen sie auf Deutsch.</p>
+          <details>
+            <summary>Bildtexte des Videos lesen</summary>
+            <ol class="transcript">
+              <li><span class="mono">0:00</span>StudyAtrium App. iOS, Android, macOS, Windows. Dieselbe Oberfläche wie die Web-App, dazu native Funktionen.</li>
+              <li><span class="mono">0:05</span>Live Activity und Dynamic Island: dein Timer auf dem Sperrbildschirm. Pausieren und fortsetzen, ohne die App zu öffnen. Widgets, Live Activity und Watch gibt es in allen 27 Sprachen.</li>
+              <li><span class="mono">0:11</span>Widgets: der Fortschritt von heute auf einen Blick – Lernzeit, Serie, Woche, nächste Session und Kursfortschritt.</li>
+              <li><span class="mono">0:16</span>Apple Watch: Fokus vom Handgelenk starten. Die Uhr steuert den Timer auf dem iPhone und fragt danach, wie die Session lief.</li>
+              <li><span class="mono">0:22</span>Apple Health (iOS): Lernbereitschaft aus deinen eigenen Gesundheitsdaten, Schlafregelmäßigkeit und ein Bewegungshinweis. Gelesen über HealthKit auf dem Gerät; keine Gesundheitswerte verlassen das iPhone.</li>
+              <li><span class="mono">0:27</span>StudyAtrium App – „Your study life, in your pocket.“ Im App Store für iPhone, iPad und Apple Watch. github.com/lukislp/studyatrium-app</li>
+            </ol>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="privacy" id="datenschutz" aria-labelledby="datenschutz-titel">
+      <div class="wrap">
+        <figure class="diagram">
+          <svg viewBox="0 0 360 540" width="360" height="540" role="img" aria-labelledby="dg-titel dg-text" xmlns="http://www.w3.org/2000/svg">
+            <title id="dg-titel">So fließen deine Daten</title>
+            <desc id="dg-text">Deine Apps auf iPhone, iPad, Apple Watch, Mac, Android, Windows und im Browser sprechen über HTTPS mit deinem Server. Dort liegen deine Kurse, Sessions und Notizen. Mitteilungen gehen vom Server über das Push-Relay zu Apple und weiter auf dein iPhone; der Text ist für dein Gerät verschlüsselt. Alexa-Anfragen gehen über die Voice Bridge an deinen Server. Relay und Bridge betreibt der Herausgeber; sie leiten nur durch und speichern nichts.</desc>
+            <defs>
+              <marker id="dg-pfeil" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                <path class="dg-head" d="M0,0 L10,5 L0,10 z"/>
+              </marker>
+            </defs>
+            <rect class="dg-box" x="1" y="1" width="358" height="84" rx="10"/>
+            <text class="dg-title" x="18" y="29">Deine Apps</text>
+            <text class="dg-text" x="18" y="51">iPhone · iPad · Apple Watch</text>
+            <text class="dg-text" x="18" y="70">Mac · Android · Windows · Browser</text>
+
+            <line class="dg-line" x1="180" y1="90" x2="180" y2="138" marker-start="url(#dg-pfeil)" marker-end="url(#dg-pfeil)"/>
+            <text class="dg-text" x="192" y="119">über HTTPS</text>
+
+            <rect class="dg-server" x="1" y="144" width="358" height="92" rx="10"/>
+            <text class="dg-big" x="18" y="176">Dein Server</text>
+            <text class="dg-text" x="18" y="200">Kurse, Sessions, Notizen.</text>
+            <text class="dg-strong" x="18" y="220">Hier liegen deine Daten.</text>
+
+            <line class="dg-line" x1="92" y1="240" x2="92" y2="308" marker-end="url(#dg-pfeil)"/>
+            <text class="dg-text" x="102" y="278">Mitteilungen</text>
+            <line class="dg-line" x1="268" y1="308" x2="268" y2="240" marker-end="url(#dg-pfeil)"/>
+            <text class="dg-text" x="278" y="278">Anfragen</text>
+
+            <rect class="dg-group" x="1" y="292" width="358" height="246" rx="10"/>
+            <rect class="dg-box" x="14" y="312" width="160" height="128" rx="8"/>
+            <text class="dg-title" x="26" y="338">Push-Relay</text>
+            <text class="dg-text" x="26" y="360">Text für dein Gerät</text>
+            <text class="dg-text" x="26" y="378">verschlüsselt</text>
+            <text class="dg-text" x="26" y="398">→ Apple → iPhone</text>
+            <text class="dg-note" x="26" y="426">speichert nichts</text>
+
+            <rect class="dg-box" x="186" y="312" width="160" height="128" rx="8"/>
+            <text class="dg-title" x="198" y="338">Voice Bridge</text>
+            <text class="dg-text" x="198" y="360">Alexa → Bridge</text>
+            <text class="dg-text" x="198" y="378">→ dein Server</text>
+            <text class="dg-note" x="198" y="426">speichert nichts</text>
+
+            <text class="dg-strong" x="18" y="474">Vom Herausgeber betrieben,</text>
+            <text class="dg-text" x="18" y="494">nur zum Durchleiten. Der Herausgeber</text>
+            <text class="dg-text" x="18" y="514">speichert nichts von deinen Daten.</text>
+          </svg>
+        </figure>
+        <div>
+          <h2 id="datenschutz-titel">Dein Server, deine Daten</h2>
+          <p class="intro">Ich biete StudyAtrium nicht als Dienst an. Zwei kleine Dienste betreibe ich trotzdem, weil Apple und Amazon es nicht anders zulassen. Beide speichern nichts.</p>
+          <dl class="claims">
+            <dt>Die Daten liegen bei dir</dt>
+            <dd><p>Kurse, Sessions und Notizen liegen auf dem Server, dessen Adresse du in der App einträgst. Die App enthält keine Analyse-, Werbe- oder Tracking-Software von Dritten. Daten aus Apple Health werden nur auf dem Gerät ausgewertet.</p></dd>
+            <dt>Push-Relay</dt>
+            <dd><p>Mitteilungen an die App-Store-App stellt Apple nur mit dem Schlüssel des Herausgebers zu, deshalb leitet mein Relay sie weiter. Titel und Text sind für dein Gerät verschlüsselt; das Relay kann sie nicht lesen und speichert nichts über dein Gerät oder deine Mitteilungen. Nicht verschlüsselt ist die Live Activity des Timers: Sie enthält nur Zeiten und Runden, keine Kursnamen.</p></dd>
+            <dt>Voice Bridge für Alexa</dt>
+            <dd><p>Ein Alexa-Skill kann nur mit einem Backend sprechen. Die Voice Bridge reicht deine Anfrage an deinen eigenen Server weiter. Sie hat keine Datenbank, schreibt keine Request-Logs und speichert nichts.</p></dd>
+          </dl>
+          <p class="fine">Wer einen Server betreibt, kann beides abschalten. Welche Metadaten Cloudflare, AWS, Apple und Amazon sehen, steht genau in der <a href="https://legal.lktec.org/studyatrium/">Datenschutzerklärung</a>. Relay und Bridge sind Open Source: <a href="https://github.com/lukislp/push-relay">push-relay</a>, <a href="https://github.com/lukislp/voice-bridge">voice-bridge</a>.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="start" id="loslegen" aria-labelledby="loslegen-titel">
+      <div class="wrap">
+        <h2 id="loslegen-titel">So fängst du an</h2>
+        <p>Jede App braucht einen StudyAtrium-Server. Drei Wege dahin:</p>
+        <div class="paths">
+          <div class="path">
+            <h3>Erst mal ansehen</h3>
+            <p>Die öffentliche Demo meldet dich automatisch mit einem Demo-Konto an. Änderungen werden nicht gespeichert. Die Adresse kannst du auch in der App eintragen.</p>
+            <p><a class="text-cta" href="https://studylife-demo.lktec.org">Demo öffnen <span aria-hidden="true">→</span></a></p>
+          </div>
+          <div class="path">
+            <h3>Eigenen Server aufsetzen</h3>
+            <ol class="steps">
+              <li>Server starten: ein Container reicht.</li>
+              <li>App installieren.</li>
+              <li>Beim ersten Start die Adresse deines Servers eintragen.</li>
+            </ol>
+            <p><a class="text-cta" href="#selbst-hosten">Zum Server <span aria-hidden="true">→</span></a></p>
+          </div>
+          <div class="path">
+            <h3>Hochschule fragen</h3>
+            <p>Vielleicht betreibt deine Hochschule, Schule oder Organisation schon einen StudyAtrium-Server. Dann brauchst du nur die App und die Adresse.</p>
+          </div>
+        </div>
+        <div class="downloads" id="laden">
+          <a class="badge-link" href="https://apps.apple.com/de/app/id6825451536">
+            <picture>
+              <source srcset="assets/img/badges/app-store-white-de-de.svg" media="(prefers-color-scheme: dark)">
+              <img src="assets/img/badges/app-store-black-de-de.svg" width="144" height="48" alt="Laden im App Store">
+            </picture>
+          </a>
+          <ul aria-label="Weitere Downloads">
+            <li><a href="https://github.com/lukislp/studyatrium-app/releases/latest">Android (APK)</a></li>
+            <li><a href="https://github.com/lukislp/studyatrium-app/releases/latest">Mac und Windows (ZIP)</a></li>
+            <li><a href="https://www.amazon.de/dp/B0HV4F63ZV">Alexa-Skill</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="host-faq" aria-label="Server und häufige Fragen">
+      <div class="wrap">
+        <div class="host" id="selbst-hosten">
+          <h2>Eigenen Server betreiben</h2>
+          <p>Der Server ist ein einziges Container-Image, Quellcode unter AGPL-3.0. Ein Container mit SQLite reicht für dich allein oder eine Familie. Für mehr Last gibt es eine fertige Kubernetes-Konfiguration mit PostgreSQL und Redis.</p>
+          <p>Beim ersten Start schreibt der Server einen einmaligen Einrichtungscode ins Log. Damit legst du das erste Konto an, alle weiteren kommen per Einladung.</p>
+          <p class="code" aria-label="Container-Image">ghcr.io/lukislp/studylife-server</p>
+          <p><a class="text-cta" href="https://github.com/lukislp/studyatrium#deployment">Anleitung im Repository <span aria-hidden="true">→</span></a></p>
+          <ul>
+            <li>Images mit cosign signiert, mit SBOM und Build-Provenienz.</li>
+            <li>Eigene Datenschutzerklärung, eigenes Impressum und eigene Nutzungsbedingungen per Umgebungsvariable; eine <a href="https://github.com/lukislp/studyatrium/blob/main/docs/operator-privacy-template.md">Vorlage</a> liegt bei.</li>
+            <li>Referenz-Setup auf einem Raspberry-Pi-Cluster: <a href="https://github.com/lukislp/studyatrium/blob/main/docs/SCALING.md">docs/SCALING.md</a>.</li>
+          </ul>
+        </div>
+        <div class="faq" id="fragen">
+          <h2>Häufige Fragen</h2>
+          <details>
+            <summary>Was kostet das?</summary>
+            <p>Nichts. Die App ist im App Store kostenlos und bietet keine Käufe an. Server und Apps sind Open Source unter AGPL-3.0. Für deinen Server zahlst du nur, was dein Hosting kostet.</p>
+          </details>
+          <details>
+            <summary>Brauche ich einen eigenen Server?</summary>
+            <p>Du brauchst Zugang zu einem: deinen eigenen oder den deiner Hochschule, Schule oder Organisation. Einen zentralen Dienst gibt es nicht. Ohne Server kannst du die Demo ausprobieren.</p>
+          </details>
+          <details>
+            <summary>Was speichert der Herausgeber?</summary>
+            <p>Nichts von deinen Daten. Das Push-Relay und die Voice Bridge leiten nur durch und speichern nichts. Selbst betreibe ich nur die öffentliche, schreibgeschützte Demo und eine Prüfinstanz für Apples App-Prüfung, die danach gelöscht wird. Die Einzelheiten stehen in der <a href="https://legal.lktec.org/studyatrium/">Datenschutzerklärung</a>.</p>
+          </details>
+          <details>
+            <summary>Gibt es die Android-App im Play Store?</summary>
+            <p>Nein. Die Android-App gibt es als signiertes APK in den <a href="https://github.com/lukislp/studyatrium-app/releases/latest">GitHub-Releases</a>. Neue Versionen installierst du über die alte, deine Daten bleiben erhalten.</p>
+          </details>
+          <details>
+            <summary>Welche Sprachen gibt es?</summary>
+            <p>27: Bulgarisch, Chinesisch (vereinfacht), Dänisch, Deutsch, Englisch, Estnisch, Finnisch, Französisch, Griechisch, Irisch, Italienisch, Kroatisch, Lettisch, Litauisch, Maltesisch, Niederländisch, Polnisch, Portugiesisch, Rumänisch, Russisch, Schwedisch, Slowakisch, Slowenisch, Spanisch, Tschechisch, Ukrainisch und Ungarisch. Die Apps folgen der Systemsprache.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div>
+        <p>StudyAtrium ist ein Open-Source-Projekt von Lukas Körber.</p>
+        <p class="small">Diese Seite setzt keine Cookies und lädt nichts von fremden Servern.</p>
+        <p class="small">Musik im Video: „Happy Beats &amp; Business Moves Vol. 12“ von Sascha Ende (<a href="https://ende.app/en/song/12881-happy-beats-business-moves-vol-12">ende.app</a>), Lizenz <a href="https://creativecommons.org/licenses/by/4.0/deed.de">CC BY 4.0</a>.</p>
+        <p class="small">Apple, das Apple-Logo, iPhone, iPad, Apple Watch, Mac und Siri sind Marken der Apple Inc., eingetragen in den USA und weiteren Ländern. App Store ist eine Dienstleistungsmarke der Apple Inc. Amazon, Alexa und alle zugehörigen Marken sind Marken von Amazon.com, Inc. oder seinen Tochtergesellschaften.</p>
+      </div>
+      <nav aria-labelledby="footer-recht">
+        <h2 id="footer-recht">Rechtliches</h2>
+        <ul>
+          <li><a href="https://lktec.org/impressum">Impressum</a></li>
+          <li><a href="https://legal.lktec.org/studyatrium/">Datenschutzerklärung</a></li>
+          <li><a href="https://legal.lktec.org/studyatrium/terms/">Nutzungsbedingungen</a></li>
+          <li><a href="https://legal.lktec.org/studyatrium/accessibility/">Erklärung zur Barrierefreiheit</a></li>
+        </ul>
+      </nav>
+      <nav aria-labelledby="footer-code">
+        <h2 id="footer-code">Quellcode</h2>
+        <ul>
+          <li><a href="https://github.com/lukislp/studyatrium">Server und Web-App</a></li>
+          <li><a href="https://github.com/lukislp/studyatrium-app">Apps</a></li>
+          <li><a href="https://github.com/lukislp/push-relay">Push-Relay</a></li>
+          <li><a href="https://github.com/lukislp/voice-bridge">Voice Bridge</a></li>
+          <li><a href="en/" hreflang="en" lang="en">English version</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
