@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://studyatrium.com/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://studyatrium.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studyatrium.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studyatrium.com/en/"/>
+  </url>
+  <url>
+    <loc>https://studyatrium.com/en/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://studyatrium.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://studyatrium.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://studyatrium.com/en/"/>
+  </url>
+</urlset>
