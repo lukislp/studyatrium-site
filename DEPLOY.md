@@ -71,6 +71,10 @@ In a browser (a private window avoids cached redirects):
 - Developer tools → **Network**: every request goes to `studyatrium.com`; the response headers of
   the page include `content-security-policy` and `strict-transport-security`.
 - Developer tools → **Console**: no CSP violations.
+- The response of `https://studyatrium.com/` has no `set-cookie` header, and in the Pages project
+  **Metrics → Web Analytics** stays off. The privacy policy (section 13.2 on legal.lktec.org) says
+  the site sets no cookies and Cloudflare runs no analytics for it; leave Web Analytics, Logpush and
+  Bot Fight Mode off, or update the policy first.
 - The push relay and the Alexa skill still work (a test notification from your server, one Alexa
   question).
 
@@ -82,4 +86,5 @@ In a browser (a private window avoids cached redirects):
   that is certain, as removal from the browser preload lists takes months.
 - Cloudflare Pages allows files up to 25 MiB; the promo video is about 16 MB.
 - The site sets no cookies and makes no third-party requests. Cloudflare as the host still processes
-  visitors' IP addresses; the privacy policy should name the site and its hosting before launch.
+  visitors' IP addresses; the privacy policy names the site and its hosting in section 13.2
+  (version 1.16, lukislp/legal#45). Merge that before connecting the domain.
